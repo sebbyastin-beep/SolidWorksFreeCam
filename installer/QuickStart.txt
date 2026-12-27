@@ -1,0 +1,46 @@
+SolidWorksFreeCam | Quick start
+
+What you need
+64-bit Windows, desktop SOLIDWORKS 2026, and an Xbox-compatible controller
+in XInput mode. The GameSir G7 Pro was used during development.
+
+Install
+1. Save your work and close SOLIDWORKS.
+2. Double-click SolidWorksFreeCam-1.0.2-x64.msi. Select Install and approve
+   the Windows administrator prompt. Select Finish.
+3. Open SOLIDWORKS. Under Tools > Add-Ins, find SolidWorksFreeCam. Check its
+   left box (Active) and, to load it on future launches, its Start Up box.
+4. Open a part or assembly. Connect the controller and click the modeling
+   area. Center both sticks, then tap Menu (the three horizontal lines).
+
+First flight
+Left stick flies; right stick looks. Use D-pad up/down for screen-relative
+vertical movement. LB/RB snap to the next 30-degree roll mark. LT/RT roll
+continuously; more pressure means faster roll. Click the left or right stick
+to toggle fine movement or fine look. Aim at a face and press X to approach.
+Tap View (two overlapping squares) to fit and reset to isometric.
+
+Settings
+Click Hide to put the flight info window away. Click its Windows notification
+area icon to show it again, or hold View and use Movement > Show flight info window.
+Click Settings in the FreeCam flight info window, or hold View for about
+two-thirds of a second. Try the live preview and choose Save. Preferences
+are stored in %LOCALAPPDATA%\SolidWorksFreeCam\FreeCam.ini for each user.
+
+If the camera does not move
+Check the Active box in Tools > Add-Ins. Check that the flight info window
+shows a controller connection. Leave any named camera view, click the model
+area, center the sticks, and tap Menu. Reconnect in XInput mode if needed.
+
+Remove
+Close SOLIDWORKS. In Windows Settings > Apps > Installed apps, find
+SolidWorksFreeCam and choose Uninstall. Your personal preferences are kept.
+
+Updating from an earlier MSI? Close SOLIDWORKS, uninstall the earlier version
+in Windows Settings > Apps, then run this MSI. Personal preferences are kept.
+
+Already installed from source?
+The MSI will ask you to remove the old registration first. In the original
+project folder, use the documented register.ps1 -Uninstall procedure. Keep
+a copy of your old bin\FreeCam.ini if you customized it. To reuse it,
+copy it to the per-user preferences path above before first launch.
